@@ -12,3 +12,9 @@ Dementsprechend stellt es sich oftmals als schwierig heraus, innerhalb eines Spi
 ## Kick-off Aufgabe 2
 #### 21.04.2018
 - Wird gefüllt mit Aufgaben Zeug
+
+## Überarbeitung des Problemszenarios
+#### 23.04.2018
+- Das Ürsprüngliche Konzept war noch nicht genau genug auf ein einzelnes Anwendungsszenario beschränkt, es wurde neu umformuliert
+- Problemszenario:<br>
+Melanie spielt gerne Videospiele und möchte gerne ihre Mehrspieler-Spiele mit anderen Leuten spielen, hat aber keinen Bekannten im Freundeskreis der ihr Interesse am Gaming teilt. Online Foren sind ihr meist zu langsam und unpraktisch um Mitspieler zu finden. Manchmal ist ihre Zeit knapp und sie möchte ihre Zeit effektiv nutzen und schnell sehen können ob Gruppen nach Mitgliedern suchen oder sie selbst möchte nach Leuten suchen.
