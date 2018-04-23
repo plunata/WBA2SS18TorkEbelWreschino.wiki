@@ -9,9 +9,11 @@ Und bei Multiplayer-Games ist es ihr häufig passiert dass sie Gruppen beigetret
 Dementsprechend stellt es sich oftmals als schwierig heraus, innerhalb eines Spiels Gleichgesinnte zu finden.
 - Lösung: Gaming-Website mit Forum, Chat- und Profilfunktionen.
 
-## Kick-off Aufgabe 2
+## Kick-off Aufgaben
+#### 14.04.2018
+- Kick-off Aufgaben Blatt 1 Wird gefüllt mit Aufgaben Zeug
 #### 21.04.2018
-- Wird gefüllt mit Aufgaben Zeug
+- Kick-off Aufgaben Blatt 2 Wird gefüllt mit Aufgaben Zeug
 
 ## Überarbeitung des Problemszenarios
 #### 23.04.2018
