@@ -1,0 +1,7 @@
+Die Kernkomponenten unseres Modells sind das Forum, der Chat und das User-Profil.
+Das Forum besteht aus Subforen zu den einzelnen Spielen und Themen, in ihnen können User Beiträge verfassen. Die Beiträge erhalten automatisch generierte Metadaten um sie besser kategorisieren zu können. Zusätzlich können die Beiträge weiter über Tags spezifiziert werden um deren nutzen bzw. Thema nochmal abzugrenzen. Es steht zudem eine Funktion bereit mit der man über neue Benachrichtigungen innerhalb markierte Subforen und neue Beiträge mit markierten Tag informiert wird. Diese Funktion wird als „abonnieren“ bezeichnet.
+Die Chatfunktion soll es dem Nutzer ermöglichen in Echtzeit mit anderen Nutzern zu kommunizieren. Man kann einen direkten Chat mit einem gewählten Nutzer oder mehreren starten.
+Den von Nutzern versendeten Nachrichten werden ebenfalls generierte Metadaten hinzugefügt wie z.B. Absendedatum. In Chats mit mehreren Nutzern kann ein Mitglied in einer Nachricht explizit erwähnt werden um diesem eine Meldung über die Erwähnung zukommen zu lassen.
+Den letzte Kernpunkt stellt das User-Profil dar.
+Im Profil können Informationen wie Interessen, Fähigkeiten, Hobbys, Erfahrungen etc. angegeben werden. Man kann hier ebenfalls seine abonnierten Tags und Beiträge verwalten sowie präsentieren.
+All diese Inhalte können dann abhängig von den Privatsphäreeinstellungen des Besitzers von allen anderen Nutzern oder nur von den als Freunden markierten Nutzern eingesehen werden.
