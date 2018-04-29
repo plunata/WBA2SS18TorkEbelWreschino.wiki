@@ -20,3 +20,12 @@ Dementsprechend stellt es sich oftmals als schwierig heraus, innerhalb eines Spi
 - Das Ürsprüngliche Konzept war noch nicht genau genug auf ein einzelnes Anwendungsszenario beschränkt, es wurde neu umformuliert
 - Problemszenario:<br>
 Melanie spielt gerne Videospiele und möchte gerne ihre Mehrspieler-Spiele mit anderen Leuten spielen, hat aber keinen Bekannten im Freundeskreis der ihr Interesse am Gaming teilt. Online Foren sind ihr meist zu langsam und unpraktisch um Mitspieler zu finden. Manchmal ist ihre Zeit knapp und sie möchte ihre Zeit effektiv nutzen und schnell sehen können ob Gruppen nach Mitgliedern suchen oder sie selbst möchte nach Leuten suchen.
+
+## Proof of Concept Steam
+#### 23.04.2018
+- Informationen ueber Steam API gesammelt
+- PoC text verfasst v.1
+- API anfrage zu einem Spiel programmiert
+#### 29.04.2018
+- PoC text erweitert v.2
+- Code an PoC angepasst und erweitert
