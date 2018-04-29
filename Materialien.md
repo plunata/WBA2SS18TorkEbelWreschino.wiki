@@ -16,4 +16,4 @@ Im Profil können Informationen wie Interessen, Fähigkeiten, Hobbys, Erfahrunge
 All diese Inhalte können dann abhängig von den Privatsphäreeinstellungen des Besitzers von allen anderen Nutzern oder nur von den als Freunden markierten Nutzern eingesehen werden.
 
 # Proof of Concept 
-[[https://github.com/plunata/WBA2SS18TorkEbelWreschino/wiki/documents/PoC_Steam.pdf|alt=PoC Steam]]
+[PoC_Steam](https://github.com/plunata/WBA2SS18TorkEbelWreschino/wiki/documents/PoC_Steam.pdf)
