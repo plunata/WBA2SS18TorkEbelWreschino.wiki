@@ -14,6 +14,3 @@ Den von Nutzern versendeten Nachrichten werden ebenfalls generierte Metadaten hi
 Den letzte Kernpunkt stellt das User-Profil dar.
 Im Profil können Informationen wie Interessen, Fähigkeiten, Hobbys, Erfahrungen etc. angegeben werden. Man kann hier ebenfalls seine abonnierten Tags und Beiträge verwalten sowie präsentieren.
 All diese Inhalte können dann abhängig von den Privatsphäreeinstellungen des Besitzers von allen anderen Nutzern oder nur von den als Freunden markierten Nutzern eingesehen werden.
-
-# Proof of Concept 
-[PoC_Steam](https://github.com/plunata/WBA2SS18TorkEbelWreschino/wiki/documents/PoC_Steam.pdf)
