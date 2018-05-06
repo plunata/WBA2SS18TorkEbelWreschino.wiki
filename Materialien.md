@@ -6,6 +6,11 @@ Melanie spielt regelmäßig Videospiele. Wenn sie allerdings nicht weiter kommt,
 # Domain model
 [[https://github.com/plunata/WBA2SS18TorkEbelWreschino/wiki/images/DomainModel.png|alt=Domain Model]]
 
+
+# Concept map
+[[https://github.com/plunata/WBA2SS18TorkEbelWreschino/wiki/images/Concept_Map.jpg|alt=Concept Map]]
+
+
 # Exposé
 Die Kernkomponenten unseres Modells sind das Forum, der Chat und das User-Profil.
 Das Forum besteht aus Subforen zu den einzelnen Spielen und Themen, in ihnen können User Beiträge verfassen. Die Beiträge erhalten automatisch generierte Metadaten um sie besser kategorisieren zu können. Zusätzlich können die Beiträge weiter über Tags spezifiziert werden um deren nutzen bzw. Thema nochmal abzugrenzen. Es steht zudem eine Funktion bereit mit der man über neue Benachrichtigungen innerhalb markierte Subforen und neue Beiträge mit markierten Tag informiert wird. Diese Funktion wird als „abonnieren“ bezeichnet.
