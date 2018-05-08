@@ -10,12 +10,12 @@ Welcome to the WBA2SS18TorkEbelWreschino wiki!
 3. [SRP Analyse](../  
 3.1 [Dienstgeber-Funktionen](../  
 3.2 [Dienstnutzer-Funktionen](../  
-4. [Analysen bestehender Web Services](../  
-4.1 [Steam Powered API](../  
-4.2 [IGDB: Free Video Game Database API](../  
-5. [REST Modellierung](../5.-REST-Modellierung#51-rest-modellierung)  
-5.1 [Rest Spezifikation](/../5.-REST-Modellierung#51-rest-spezifikation)  
-5.2 [Ressourcen](/5.-REST-Modellierung#52-ressourcen)  
+4. [Analysen bestehender Web Services](4.-Analysen-bestehender-Web-Services)  
+4.1 [Steam Powered API](4.-Analysen-bestehender-Web-Services#41-steam-powered-api)  
+4.2 [IGDB: Free Video Game Database API](4.-Analysen-bestehender-Web-Services#42-igdb-free-video-game-database-api)  
+5. [REST Modellierung](5.-REST-Modellierung#51-rest-modellierung)  
+5.1 [Rest Spezifikation](5.-REST-Modellierung#51-rest-spezifikation)  
+5.2 [Ressourcen](5.-REST-Modellierung#52-ressourcen)  
 5.3 [HTTP Statuscodes](5.-REST-Modellierung#53-http-statuscodes)  
 
 
