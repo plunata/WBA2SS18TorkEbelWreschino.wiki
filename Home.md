@@ -1,5 +1,3 @@
-Welcome to the WBA2SS18TorkEbelWreschino wiki!
-
 # Inhaltsverzeichnis
 #### 1. [Exposé](1.-Exposé)  
 1.1 [Einleitung](1.-Exposé#11-einleitung)  
