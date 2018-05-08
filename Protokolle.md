@@ -29,3 +29,16 @@ Melanie spielt gerne Videospiele und möchte gerne ihre Mehrspieler-Spiele mit a
 #### 29.04.2018
 - PoC text erweitert v.2
 - Code an PoC angepasst und erweitert
+
+## Domain Model
+#### 16.04.2018
+- erstellung des ersten Domain models
+#### 23.04.2018
+- final version des domain model erstellt
+#### 30.04.2018
+- erstellung der Concept map
+
+## Dienstgeber
+#### 7.05.2018
+- server ist lauffaehig und hoert auf einen Port
+- eine erste funktionierende resource hinzugefuegt
