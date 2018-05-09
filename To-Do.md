@@ -13,6 +13,8 @@
   - [ ] Events
   - [ ] Gruppen
 - [ ] REST-Modellierung "Teilnahme-Voraussetzungen" bzw Tags bereden
+- [ ] Dokumentation für heute
+- [ ] "Games" in REST-Ressourcen hinzufügen
 
 
 ***
