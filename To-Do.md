@@ -3,6 +3,8 @@
   - [ ] HTTP Statuscodes
   - [x] Querys umbenennen
   - [x] Querys umbenennen
+  - [ ] "Teilnahme-Voraussetzungen" bzw Tags bereden
+  - [ ] "Games" in Ressourcen hinzufügen
 - [ ] Einleitung schreiben
 - [ ] READ.ME überarbeiten: Professoren info hinzufügen, Wiki im READ.ME verlinken
 - [ ] SRP-Analyse überarbeiten
@@ -12,9 +14,7 @@
   - [ ] Games
   - [ ] Events
   - [ ] Gruppen
-- [ ] REST-Modellierung "Teilnahme-Voraussetzungen" bzw Tags bereden
 - [ ] Dokumentation für heute
-- [ ] "Games" in REST-Ressourcen hinzufügen
 
 
 ***
