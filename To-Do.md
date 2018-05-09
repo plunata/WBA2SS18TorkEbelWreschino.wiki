@@ -1,6 +1,6 @@
 09.05.
 - [ ] REST-Spezifikationen überarbeiten:
-  - [ ] HTTP Statuscodes
+  - [ ] HTTP Statuscodes Tabelle ergänzen
   - [x] Querys umbenennen
   - [ ] Event "Teilnahme-Voraussetzungen" bzw Tags bereden
   - [ ] "Games" in Ressourcen hinzufügen
@@ -11,8 +11,8 @@
 - [ ] Dienstgeber REST-Programmierung für:
   - [ ] Users (Natalie)
   - [ ] Games (Natalie)
-  - [ ] Events ()
-  - [ ] Gruppen ()
+  - [ ] Events (Aaron)
+  - [ ] Gruppen (Sergej)
 - [ ] Dokumentation für heute
 
 
