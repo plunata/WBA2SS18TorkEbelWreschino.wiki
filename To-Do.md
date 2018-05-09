@@ -12,6 +12,7 @@
   - [ ] Games
   - [ ] Events
   - [ ] Gruppen
+- [ ] REST-Modellierung "Teilnahme-Voraussetzungen" bzw Tags bereden
 
 
 ***
