@@ -5,7 +5,7 @@
   - [ ] Event "Teilnahme-Voraussetzungen" bzw Tags bereden
   - [ ] "Games" in Ressourcen hinzufügen
 - [ ] Einleitung schreiben
-- [ ] READ.ME überarbeiten: Professoren info hinzufügen, Wiki im READ.ME verlinken
+- [x] READ.ME überarbeiten: Professoren info hinzufügen, Wiki im READ.ME verlinken
 - [ ] SRP-Analyse überarbeiten
 - [ ] Proof-Of-Concept von IGDB
 - [ ] Dienstgeber REST-Programmierung für:
