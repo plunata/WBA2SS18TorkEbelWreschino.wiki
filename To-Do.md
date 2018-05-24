@@ -3,7 +3,7 @@
   - [ ] HTTP Statuscodes Tabelle ergänzen
   - [x] Querys umbenennen
   - [x] Event "Teilnahme-Voraussetzungen" bzw Tags bereden
-  - [ ] "Games" in Ressourcen hinzufügen
+  - [x] "Games" in Ressourcen hinzufügen
 - [ ] Einleitung schreiben
 - [x] READ.ME überarbeiten: Professoren info hinzufügen, Wiki im READ.ME verlinken
 - [ ] SRP-Analyse überarbeiten
