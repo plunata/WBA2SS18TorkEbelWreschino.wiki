@@ -20,3 +20,4 @@
 
 ab dem 28.05:
 - [ ] Topic-Modellierung
+- [ ] Package.json ueberarbeiten
