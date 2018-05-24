@@ -2,7 +2,7 @@
 - [ ] REST-Spezifikationen überarbeiten:
   - [ ] HTTP Statuscodes Tabelle ergänzen
   - [x] Querys umbenennen
-  - [ ] Event "Teilnahme-Voraussetzungen" bzw Tags bereden
+  - [x] Event "Teilnahme-Voraussetzungen" bzw Tags bereden
   - [ ] "Games" in Ressourcen hinzufügen
 - [ ] Einleitung schreiben
 - [x] READ.ME überarbeiten: Professoren info hinzufügen, Wiki im READ.ME verlinken
