@@ -11,8 +11,8 @@
 - [ ] Dienstgeber REST-Programmierung für:
   - [ ] Users (Natalie)
   - [ ] Games (Natalie)
-  - [x] Events (Aaron)
-  - [ ] Gruppen (Sergej)
+  - [ ] Events (Sergej)
+  - [x] Gruppen (Aaron)
 - [ ] Dokumentation für heute
 
 
