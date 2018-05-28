@@ -1,4 +1,4 @@
-09.05.
+09. May - 27. May
 - [ ] REST-Spezifikationen überarbeiten:
   - [ ] HTTP Statuscodes Tabelle ergänzen
   - [x] Querys umbenennen
@@ -18,6 +18,9 @@
 
 ***
 
-ab dem 28.05:
+ab dem 28. May
 - [ ] Topic-Modellierung
 - [ ] Package.json ueberarbeiten
+- [ ] Publish/Subscribe model erstellen
+- [ ] Publish/Subscribe Schnittstelle entwickeln
+- [ ] Faye fuer Gruppensuche entwickeln
