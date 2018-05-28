@@ -18,10 +18,12 @@
 
 ***
 
-ab dem 28. May
+ab dem 28. May - 18. June
 - [ ] Topic-Modellierung
 - [ ] Package.json ueberarbeiten
 - [ ] Publish/Subscribe model erstellen
 - [ ] Publish/Subscribe Schnittstelle entwickeln
 - [ ] Faye fuer Gruppensuche entwickeln
 - [ ] Waterfall to save databases
+- [ ] Beschreibung Anwendungslogic
+- [ ] Resourcendefintion REST fertig
