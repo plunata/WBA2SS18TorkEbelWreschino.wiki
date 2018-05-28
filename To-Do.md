@@ -25,5 +25,5 @@ ab dem 28. May - 18. June
 - [ ] Publish/Subscribe Schnittstelle entwickeln
 - [ ] Faye fuer Gruppensuche entwickeln
 - [ ] Waterfall to save databases
-- [ ] Beschreibung Anwendungslogic
+- [ ] Beschreibung Anwendungslogik
 - [ ] Resourcendefintion REST fertig
