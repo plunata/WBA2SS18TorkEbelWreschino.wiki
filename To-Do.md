@@ -24,3 +24,4 @@ ab dem 28. May
 - [ ] Publish/Subscribe model erstellen
 - [ ] Publish/Subscribe Schnittstelle entwickeln
 - [ ] Faye fuer Gruppensuche entwickeln
+- [ ] Waterfall to save databases
