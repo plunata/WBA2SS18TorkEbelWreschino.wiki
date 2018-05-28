@@ -42,3 +42,8 @@ Melanie spielt gerne Videospiele und möchte gerne ihre Mehrspieler-Spiele mit a
 #### 7.05.2018
 - server ist lauffaehig und hoert auf einen Port
 - eine erste funktionierende resource hinzugefuegt
+
+#### 9.05.2018
+- ToDo liste erstellt
+- READ.ME ueberarbeitet
+- REST Modellierung angepasst
