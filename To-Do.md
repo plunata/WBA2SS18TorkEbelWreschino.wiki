@@ -27,3 +27,4 @@ ab dem 28. May - 18. June
 - [ ] Waterfall to save databases
 - [ ] Beschreibung Anwendungslogik
 - [ ] Resourcendefintion REST fertig
+- [ ] 3 Use-Cases geschrieben und umgesetzt 
