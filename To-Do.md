@@ -13,7 +13,7 @@
   - [ ] Games (Natalie)
   - [ ] Events (Sergej)
   - [x] Gruppen (Aaron)
-- [ ] Dokumentation für heute
+- [x] Dokumentation für heute
 
 
 ***
