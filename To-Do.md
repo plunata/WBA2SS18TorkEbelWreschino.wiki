@@ -24,7 +24,7 @@ ab dem 28. May - 18. June
 - [ ] Publish/Subscribe model erstellen
 - [ ] Publish/Subscribe Schnittstelle entwickeln
 - [ ] Faye fuer Gruppensuche entwickeln
-- [ ] Waterfall to save databases
+- [x] Waterfall to save databases
 - [ ] Beschreibung Anwendungslogik
 - [ ] Resourcendefintion REST fertig
 - [ ] 3 Use-Cases geschrieben und umgesetzt 
