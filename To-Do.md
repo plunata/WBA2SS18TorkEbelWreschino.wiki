@@ -1,6 +1,6 @@
 09. May - 27. May
-- [ ] REST-Spezifikationen überarbeiten:
-  - [ ] HTTP Statuscodes Tabelle ergänzen
+- [x] REST-Spezifikationen überarbeiten:
+  - [x] HTTP Statuscodes Tabelle ergänzen
   - [x] Querys umbenennen
   - [x] Event "Teilnahme-Voraussetzungen" bzw Tags bereden
   - [x] "Games" in Ressourcen hinzufügen
