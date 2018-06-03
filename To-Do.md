@@ -4,13 +4,13 @@
   - [x] Querys umbenennen
   - [x] Event "Teilnahme-Voraussetzungen" bzw Tags bereden
   - [x] "Games" in Ressourcen hinzufügen
-- [ ] Einleitung schreiben
+- [x] Einleitung schreiben
 - [x] READ.ME überarbeiten: Professoren info hinzufügen, Wiki im READ.ME verlinken
 - [ ] SRP-Analyse überarbeiten
 - [ ] Proof-Of-Concept von IGDB
 - [ ] Dienstgeber REST-Programmierung für:
-  - [ ] Users (Natalie)
-  - [ ] Games (Natalie)
+  - [x] Users (Natalie)
+  - [x] Games (Natalie)
   - [ ] Events (Sergej)
   - [x] Gruppen (Aaron)
 - [x] Dokumentation für heute
