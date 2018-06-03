@@ -7,9 +7,9 @@
 - [x] Einleitung schreiben
 - [x] READ.ME überarbeiten: Professoren info hinzufügen, Wiki im READ.ME verlinken
 - [ ] SRP-Analyse überarbeiten
-- [ ] Proof of Concept
-  - [ ] von Steam API überarbeiten ( [Vorlage](https://www.medieninformatik.th-koeln.de/w/Proof_of_Concept) )
-  - [ ] von IGDB erstellen
+- [ ] Proof of Concept/API Analyse
+  - [ ] PoC von Steam API überarbeiten ( [Vorlage](https://www.medieninformatik.th-koeln.de/w/Proof_of_Concept) )
+  - [ ] API Analyse von IGDB erstellen
 - [ ] Dienstgeber REST-Programmierung für:
   - [x] Users (Natalie)
   - [x] Games (Natalie)
