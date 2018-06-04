@@ -1,4 +1,5 @@
-# Inhaltsverzeichnis
+# Inhaltsverzeichnis  
+
 #### 1. [Exposé](1.-Exposé)  
 1.1 [Einleitung](1.-Exposé#11-einleitung)  
 1.2 [Problemszenario](1.-Exposé#12-problemszenario-melanie-sucht-gleichgesinnte-gamer)  
@@ -21,6 +22,8 @@
 9.0.2 [Protokolle](9.0-Projekt-Dokumentation#Protokolle)  
 #### 9.1 [Arbeitsmatrix](9.1-Arbeitsmatrix)
 
+
+&nbsp;
 
 # Projektablauf und Meilensteine
 
