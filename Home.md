@@ -18,6 +18,7 @@
 5.1 [Rest Spezifikation](5.-REST-Modellierung#51-rest-spezifikation)  
 5.2 [Ressourcen](5.-REST-Modellierung#52-ressourcen)  
 5.3 [HTTP Statuscodes](5.-REST-Modellierung#53-http-statuscodes)  
+#### 6. [Anwendungslogik](6.-Anwendungslogik)  
 #### 9.0 [Projekt Dokumentation](9.0-Projekt-Dokumentation)
 9.0.1 [Dokumentation](9.0-Projekt-Dokumentation#dokumentation)  
 9.0.2 [Protokolle](9.0-Projekt-Dokumentation#Protokolle)  
