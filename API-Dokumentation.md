@@ -27,6 +27,9 @@ If you do not specify a format, your results will be returns in the JSON format.
 ## Resources
 All API calls take the form "http://api.[placeholder].com/{resource name}".
 
+
+&nbsp;
+
 ### Games/{gameId}
 Example URL: http://api.[placeholder].com/games/123 (this will return the game information about 'World of Warcraft')
 
@@ -49,6 +52,9 @@ Returns basic game information for a Game
 - cover
   - Object with information to the url of the image and the width and hight
 
+
+&nbsp;
+
 ### Games
 Example URL: http://api.[placeholder].com/games
 
@@ -67,6 +73,9 @@ Returns **list** of few information about all games
 #### Private Data
 - id
   - id of the game
+
+
+&nbsp;
 
 ### Users
 Example URL: http://api.[placeholder].com/users
@@ -93,6 +102,9 @@ Returns **list** of all Information about all users
 #### Private Data
 - id
   - id of the user
+
+
+&nbsp;
 
 ### Users/{userId}
 Example URL: http://api.[placeholder].com/users/1
@@ -122,3 +134,155 @@ Returns all information of this user
 #### Private Data
 - id
   - id of the user
+
+
+&nbsp;
+
+### Events
+Example URL: http://api.[placeholder].com/events
+
+#### Return Value
+Returns **list** of all Information about all events
+
+#### Method
+- GET
+
+#### Public Data
+- name
+  - name of the event
+- members
+  - list of the users that are in the event
+  - only the link to the user is saved
+- queue
+  - list of the users that are in the event
+  - only the link to the user is saved
+- href
+  - the link to the information of the event
+- game
+  - the game that belongs to thie event
+- requirements
+  - the requirements that are set for the event
+- tags
+  - List of all tags that belong to this event
+
+#### Private Data
+- id
+  - id of the event
+- members
+  - list of the users that are in the event
+  - the ids are saved in the list
+
+
+&nbsp;
+
+### Events/{eventId}
+Example URL: http://api.[placeholder].com/events/1
+
+#### Return Value
+Returns information about the event
+
+#### Method
+- GET
+- PUT
+- POST
+- DELETE
+
+#### Public Data
+- name
+  - name of the event
+- members
+  - list of the users that are in the event
+  - only the link to the user is saved
+- queue
+  - list of the users that are in the event
+  - only the link to the user is saved
+- href
+  - the link to the information of the event
+- game
+  - the game that belongs to thie event
+- requirements
+  - the requirements that are set for the event
+- tags
+  - List of all tags that belong to this event
+
+#### Private Data
+- id
+  - id of the event
+- members
+  - list of the users that are in the event
+  - the ids are saved in the list
+
+
+&nbsp;
+
+### Groups
+Example URL: http://api.[placeholder].com/groups
+
+#### Return Value
+Returns **list** of all Information about all group
+
+#### Method
+- GET
+
+#### Public Data
+- name
+  - name of the group
+- members
+  - list of the users that are in the group
+  - only the link to the user is saved
+- maxMember
+  - the amout of max members in a group
+- href
+  - the link to the information of the group
+- game
+  - the game that belongs to thie group
+- requirements
+  - the requirements that are set for the group
+- tags
+  - List of all tags that belong to this group
+
+#### Private Data
+- id
+  - id of the group
+- members
+  - list of the users that are in the group
+  - the ids are saved in the list
+
+
+&nbsp;
+
+### Groups/{groupId}
+Example URL: http://api.[placeholder].com/groups/1
+
+#### Return Value
+Returns the information of the group
+
+#### Method
+- GET
+- PUT
+- POST
+- DELETE
+
+#### Public Data
+- name
+  - name of the group
+- members
+  - list of the users that are in the group
+  - only the link to the user is saved
+- maxMember
+  - the amout of max members in a group
+- href
+  - the link to the information of the group
+- game
+  - the game that belongs to thie group
+- requirements
+  - the requirements that are set for the group
+- tags
+  - List of all tags that belong to this group
+
+#### Private Data
+- id
+  - id of the group
+- members
+  - list of the users that are in the group
+  - the ids are saved in the list
