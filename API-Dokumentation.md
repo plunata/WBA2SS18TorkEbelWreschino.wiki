@@ -55,6 +55,9 @@ Example URL: http://api.[placeholder].com/games
 #### Return Value
 Returns **list** of few information about all games
 
+#### Method
+- GET
+
 #### Public Data
 - name
   - name of the game
@@ -64,3 +67,58 @@ Returns **list** of few information about all games
 #### Private Data
 - id
   - id of the game
+
+### Users
+Example URL: http://api.[placeholder].com/users
+
+#### Return Value
+Returns **list** of all Information about all users
+
+#### Method
+- GET
+
+#### Public Data
+- name
+  - name of the user
+- nachname
+  - the surname of the user
+- username
+  - user name and display name if the user
+- href
+  - the link to the information of the user
+- games
+  - a list with all games the user likes
+  - game contains name and tags
+
+#### Private Data
+- id
+  - id of the user
+
+### Users/{userId}
+Example URL: http://api.[placeholder].com/users/1
+
+#### Return Value
+Returns all information of this user
+
+#### Method
+- GET
+- PUT
+- POST
+- DLETE
+
+#### Public Data
+- name
+  - name of the user
+- nachname
+  - the surname of the user
+- username
+  - user name and display name if the user
+- href
+  - the link to the information of the user
+- games
+  - a list with all games the user likes
+  - game contains name and tags
+
+#### Private Data
+- id
+  - id of the user
