@@ -1,1 +1,66 @@
-# Summary
+## License and further documentation
+
+We are providing this API, so website developers can use data from us in new and interesting ways. We are allowing developers to query our Server for information that they can present on their own sites.  
+
+
+&nbsp;
+
+## Web API Key
+
+We are proving all Data of our API without any API Key.
+
+
+&nbsp;
+
+## Output Formats
+Every method can return its results in only 1 format: JSON.  
+
+#### JSON
+ - The API returns an object containing the named object with the result data.
+ - Arrays are represented as an array with the name of the type of the objects in the array (ie. an object named "items" containing an array of objects of type "item" would be represented as an object named "items" containing an array named "item" containing several objects following the "item" structure).
+
+If you do not specify a format, your results will be returns in the JSON format.
+
+
+&nbsp;
+
+## Resources
+All API calls take the form "http://api.[placeholder].com/{resource name}".
+
+### Games/{gameId}
+Example URL: http://api.[placeholder].com/games/123 (this will return the game information about 'World of Warcraft')
+
+#### Return Value
+
+Returns basic game information for a Game
+
+#### Method
+- GET
+
+#### Public Data
+- gameId
+  - Id of the game
+- name
+  - Name of the game
+- rating
+  - the global rating for this game
+- release_dates
+  - the release dates for the game and the dlc's
+- cover
+  - Object with information to the url of the image and the width and hight
+
+### Games
+Example URL: http://api.[placeholder].com/games
+
+#### Return Value
+Returns **list** of few information about all games
+
+#### Public Data
+- name
+  - name of the game
+- href
+  - link to all informaton of the game
+
+#### Private Data
+- id
+  - id of the game
