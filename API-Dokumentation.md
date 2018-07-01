@@ -1,32 +1,28 @@
 ## License and further documentation
 
-We are providing this API, so website developers can use data from us in new and interesting ways. We are allowing developers to query our Server for information that they can present on their own sites.  
-
+We are providing this API so website developers can use our data in new and interesting ways. We allow developers to query our server for information that they can present on their own websites.  
 
 &nbsp;
 
 ## Web API Key
 
-We are proving all Data of our API without any API Key.
-
+We are providing all API data without an API key.
 
 &nbsp;
 
 ## Output Formats
-Every method can return its results in only 1 format: JSON.  
+Every method returns its results only in JSON format.  
 
 #### JSON
  - The API returns an object containing the named object with the result data.
- - Arrays are represented as an array with the name of the type of the objects in the array (ie. an object named "items" containing an array of objects of type "item" would be represented as an object named "items" containing an array named "item" containing several objects following the "item" structure).
+ - Arrays are represented as an array with the name of the type of the objects it contains (i.e. an object named "items" would contain an array of (several) objects from the same type following the "item" structure).
 
-If you do not specify a format, your results will be returns in the JSON format.
-
+If you do not specify a format, your results will be returned in JSON format.
 
 &nbsp;
 
 ## Resources
 All API calls take the form "http://api.[placeholder].com/{resource name}".
-
 
 &nbsp;
 
@@ -35,23 +31,22 @@ Example URL: http://api.[placeholder].com/games/123 (this will return the game i
 
 #### Return Value
 
-Returns basic game information for a Game
+Returns basic game informations about a certain game.
 
 #### Method
 - GET
 
 #### Public Data
-- gameId
-  - Id of the game
+- gameID
+  - ID of the game
 - name
-  - Name of the game
+  - name of the game
 - rating
-  - the global rating for this game
+  - global rating for this game
 - release_dates
-  - the release dates for the game and the dlc's
+  - release dates for a certain game and its DLCs
 - cover
-  - Object with information to the url of the image and the width and hight
-
+  - object that contains information about the image url and the image's width and height
 
 &nbsp;
 
@@ -59,21 +54,20 @@ Returns basic game information for a Game
 Example URL: http://api.[placeholder].com/games
 
 #### Return Value
-Returns **list** of few information about all games
+Returns **list** with information about all games
 
 #### Method
 - GET
 
 #### Public Data
 - name
-  - name of the game
+  - name of each games
 - href
-  - link to all informaton of the game
+  - link to informations about each game
 
 #### Private Data
 - id
-  - id of the game
-
+  - ID of each game
 
 &nbsp;
 
@@ -81,28 +75,27 @@ Returns **list** of few information about all games
 Example URL: http://api.[placeholder].com/users
 
 #### Return Value
-Returns **list** of all Information about all users
+Returns **list** containing informations about all users
 
 #### Method
 - GET
 
 #### Public Data
 - name
-  - name of the user
+  - name of each users
 - nachname
-  - the surname of the user
+  - surname of each user
 - username
-  - user name and display name if the user
+  - user name and display names of each user
 - href
-  - the link to the information of the user
+  - link to informations about each user
 - games
-  - a list with all games the user likes
-  - game contains name and tags
+  - list containing all games each user likes
+  - every listed game contains name and tags
 
 #### Private Data
 - id
-  - id of the user
-
+  - ID of each user
 
 &nbsp;
 
@@ -110,7 +103,7 @@ Returns **list** of all Information about all users
 Example URL: http://api.[placeholder].com/users/1
 
 #### Return Value
-Returns all information of this user
+Returns all information about a certain user
 
 #### Method
 - GET
@@ -120,21 +113,20 @@ Returns all information of this user
 
 #### Public Data
 - name
-  - name of the user
+  - name of a certain user
 - nachname
-  - the surname of the user
+  - surname of a certain user
 - username
-  - user name and display name if the user
+  - user name and display name of the user
 - href
-  - the link to the information of the user
+  - link to information about the user
 - games
-  - a list with all games the user likes
-  - game contains name and tags
+  - list of all games a certain user likes
+  - every game contains name and tags
 
 #### Private Data
 - id
-  - id of the user
-
+  - ID of a certain user
 
 &nbsp;
 
@@ -149,29 +141,28 @@ Returns **list** of all Information about all events
 
 #### Public Data
 - name
-  - name of the event
+  - name of a certain event
 - members
-  - list of the users that are in the event
-  - only the link to the user is saved
+  - list of users that are participating in the event
+  - only user links are listed
 - queue
-  - list of the users that are in the event
-  - only the link to the user is saved
+  - list of users that are about to participate in the event
+  - only user links are listed
 - href
-  - the link to the information of the event
+  - link to information about the event
 - game
-  - the game that belongs to thie event
+  - game related to this event
 - requirements
-  - the requirements that are set for the event
+  - requirements set for this event
 - tags
-  - List of all tags that belong to this event
+  - list of all tags related to this event
 
 #### Private Data
 - id
-  - id of the event
+  - ID of the event
 - members
-  - list of the users that are in the event
-  - the ids are saved in the list
-
+  - list of users that are participating in this event
+  - only user IDs are listed
 
 &nbsp;
 
@@ -179,7 +170,7 @@ Returns **list** of all Information about all events
 Example URL: http://api.[placeholder].com/events/1
 
 #### Return Value
-Returns information about the event
+Returns information about a certain event
 
 #### Method
 - GET
@@ -189,29 +180,28 @@ Returns information about the event
 
 #### Public Data
 - name
-  - name of the event
+  - name of a certain event
 - members
-  - list of the users that are in the event
-  - only the link to the user is saved
+  - list of users that are participating in this event
+  - only user links are listed
 - queue
-  - list of the users that are in the event
-  - only the link to the user is saved
+  - list of users that are about to participate in this event
+  - only user links are listed
 - href
-  - the link to the information of the event
+  - link to information about this event
 - game
-  - the game that belongs to thie event
+  - game related to this event
 - requirements
-  - the requirements that are set for the event
+  - requirements set for this event
 - tags
-  - List of all tags that belong to this event
+  - list of all tags related to this event
 
 #### Private Data
 - id
-  - id of the event
+  - ID of the event
 - members
-  - list of the users that are in the event
-  - the ids are saved in the list
-
+  - list of users that are participating in this event
+  - only user IDs are listed
 
 &nbsp;
 
@@ -219,35 +209,34 @@ Returns information about the event
 Example URL: http://api.[placeholder].com/groups
 
 #### Return Value
-Returns **list** of all Information about all group
+Returns **list** containing information about all groups
 
 #### Method
 - GET
 
 #### Public Data
 - name
-  - name of the group
+  - name of each group
 - members
-  - list of the users that are in the group
-  - only the link to the user is saved
+  - list of users that are participating in each group
+  - only user links are listed
 - maxMember
-  - the amout of max members in a group
+  - maximum amount of members in each group
 - href
-  - the link to the information of the group
+  - link to the information about each group
 - game
-  - the game that belongs to thie group
+  - games related to each groups
 - requirements
-  - the requirements that are set for the group
+  - requirements set for each group
 - tags
-  - List of all tags that belong to this group
+  - list of all tags that are related to each group
 
 #### Private Data
 - id
-  - id of the group
+  - IDs of the groups
 - members
-  - list of the users that are in the group
-  - the ids are saved in the list
-
+  - list of users that are participating in each group
+  - only user IDs are listed
 
 &nbsp;
 
@@ -255,7 +244,7 @@ Returns **list** of all Information about all group
 Example URL: http://api.[placeholder].com/groups/1
 
 #### Return Value
-Returns the information of the group
+Returns the information about a certain group
 
 #### Method
 - GET
@@ -265,24 +254,24 @@ Returns the information of the group
 
 #### Public Data
 - name
-  - name of the group
+  - name of this group
 - members
-  - list of the users that are in the group
-  - only the link to the user is saved
+  - list of the users that are participating in the group
+  - only the user links are listed
 - maxMember
-  - the amout of max members in a group
+  - maximum amount of members in a group
 - href
-  - the link to the information of the group
+  - link to information about the group
 - game
-  - the game that belongs to thie group
+  - game related to this group
 - requirements
-  - the requirements that are set for the group
+  - requirements set for this group
 - tags
-  - List of all tags that belong to this group
+  - list of all tags that are related to this group
 
 #### Private Data
 - id
-  - id of the group
+  - ID of the group
 - members
-  - list of the users that are in the group
-  - the ids are saved in the list
+  - list of users participating in this group
+  - only the user IDs are listed
