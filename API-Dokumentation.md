@@ -22,12 +22,12 @@ If you do not specify a format, your results will be returned in JSON format.
 &nbsp;
 
 ## Resources
-All API calls take the form "http://api.[placeholder].com/{resource name}".
+All API calls take the form `http://api.[placeholder].com/{resource name}`.
 
 &nbsp;
 
 ### Games/{gameId}
-Example URL: http://api.[placeholder].com/games/123 (this will return the game information about 'World of Warcraft')
+Example URL: `http://api.[placeholder].com/games/123` (this will return the game information about 'World of Warcraft')
 
 #### Return Value
 
@@ -51,7 +51,7 @@ Returns basic game informations about a certain game.
 &nbsp;
 
 ### Games
-Example URL: http://api.[placeholder].com/games
+Example URL: `http://api.[placeholder].com/games`
 
 #### Return Value
 Returns **list** with information about all games
@@ -72,7 +72,7 @@ Returns **list** with information about all games
 &nbsp;
 
 ### Users
-Example URL: http://api.[placeholder].com/users
+Example URL: `http://api.[placeholder].com/users`
 
 #### Return Value
 Returns **list** containing informations about all users
@@ -100,7 +100,7 @@ Returns **list** containing informations about all users
 &nbsp;
 
 ### Users/{userId}
-Example URL: http://api.[placeholder].com/users/1
+Example URL: `http://api.[placeholder].com/users/1`
 
 #### Return Value
 Returns all information about a certain user
@@ -131,7 +131,7 @@ Returns all information about a certain user
 &nbsp;
 
 ### Events
-Example URL: http://api.[placeholder].com/events
+Example URL: `http://api.[placeholder].com/events`
 
 #### Return Value
 Returns **list** of all Information about all events
@@ -167,7 +167,7 @@ Returns **list** of all Information about all events
 &nbsp;
 
 ### Events/{eventId}
-Example URL: http://api.[placeholder].com/events/1
+Example URL: `http://api.[placeholder].com/events/1`
 
 #### Return Value
 Returns information about a certain event
@@ -206,7 +206,7 @@ Returns information about a certain event
 &nbsp;
 
 ### Groups
-Example URL: http://api.[placeholder].com/groups
+Example URL: `http://api.[placeholder].com/groups`
 
 #### Return Value
 Returns **list** containing information about all groups
@@ -241,7 +241,7 @@ Returns **list** containing information about all groups
 &nbsp;
 
 ### Groups/{groupId}
-Example URL: http://api.[placeholder].com/groups/1
+Example URL: `http://api.[placeholder].com/groups/1`
 
 #### Return Value
 Returns the information about a certain group
