@@ -1,6 +1,7 @@
 # Inhaltsverzeichnis  
 
 #### 1. [Exposé](1.-Exposé)  
+1.0 [Einleitung](1.-Exposé#10-Über-dieses-projekt)  
 1.1 [Einleitung](1.-Exposé#11-einleitung)  
 1.2 [Problemszenario](1.-Exposé#12-problemszenario-melanie-sucht-gleichgesinnte-gamer)  
 1.3 [Projektziele](1.-Exposé#13-projektziele)  
