@@ -19,7 +19,7 @@
 5.0.1 [Rest Spezifikation](5.-REST-Modellierung#51-rest-spezifikation)  
 5.0.2 [Ressourcen](5.-REST-Modellierung#52-ressourcen)  
 5.0.3 [HTTP Statuscodes](5.-REST-Modellierung#53-http-statuscodes)  
-#### [5.1-Topic-Modellierung](5.1-Topic-Modellierung)  
+#### 5.1 [Topic Modellierung](5.1-Topic-Modellierung)  
 #### 6. [Anwendungslogik](6.-Anwendungslogik)  
 6.1 [Dienstgeber](6.-Anwendungslogik#61-dienstgeber)  
 6.2 [Dienstnutzer](6.-Anwendungslogik#62-dienstnutzer)  
