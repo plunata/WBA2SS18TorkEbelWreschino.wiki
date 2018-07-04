@@ -25,7 +25,7 @@
 #### 7.0 [Use Cases](7.-Use-Cases)  
 #### 9.0 [Projekt Dokumentation](9.0-Verlauf-der-Projektdokumentation-&-Protokolle)  
 9.0.1 [Dokumentation](9.0-Verlauf-der-Projektdokumentation-&-Protokolle#dokumentation)  
-9.0.2 [Protokolle](9.0-Verlauf-der-Projektdokumentation-&-Protokolle#Protokolle)  
+9.0.2 [Protokolle](9.0-Verlauf-der-Projektdokumentation-&-Protokolle#protokolle)  
 #### 9.1 [Arbeitsmatrix](9.1-Arbeitsmatrix)
 
 
