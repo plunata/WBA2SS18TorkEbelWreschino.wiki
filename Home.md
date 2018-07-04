@@ -8,7 +8,7 @@
 #### 2. [Modelle](2.-Modelle)  
 2.1 [Domain model](2.-Modelle#21-domain-model)  
 2.2 [Concept map](2.-Modelle#22-concept-map)  
-2.3 [Publish Subscribe Modelle](2.-Model#23-publish-subscribe-model)  
+2.3 [Publish Subscribe Model](2.-Modelle#23-publish-subscribe-model)  
 #### 3. [SRP Analyse](3.-SRP-Analyse)  
 3.1 [Dienstgeber-Funktionen](3.-SRP-Analyse#31-dienstgeber-funktionen)  
 3.2 [Dienstnutzer-Funktionen](3.-SRP-Analyse#32-dienstnutzer-funktionen)  
