@@ -5,7 +5,7 @@
 1.1 [Einleitung](1.-Exposé#11-einleitung)  
 1.2 [Problemszenario](1.-Exposé#12-problemszenario-melanie-sucht-gleichgesinnte-gamer)  
 1.3 [Projektziele](1.-Exposé#13-projektziele)  
-#### 2. [Domain Model](2.-Domain-Model)  
+#### 2. [Modelle](2.-Modelle)  
 2.1 [Domain model](2.-Domain-Model#21-domain-model)  
 2.2 [Concept map](2.-Domain-Model#22-concept-map)  
 2.3 [Publish Subscribe Model](2.-Domain-Model#23-publish-subscribe-model)  
