@@ -14,7 +14,7 @@
 3.2 [Dienstnutzer-Funktionen](3.-SRP-Analyse#32-dienstnutzer-funktionen)  
 #### 4. [Analysen bestehender Web Services](4.-Analysen-bestehender-Web-Services)  
 4.1 [Steam Powered API](4.-Analysen-bestehender-Web-Services#41-steam-powered-api)  
-4.2 [IGDB: Free Video Game Database API](4.-Analysen-bestehender-Web-Services#42-igdb-free-video-game-database-api/igdb_api)  
+4.2 [IGDB: Free Video Game Database API](4.-Analysen-bestehender-Web-Services#42-igdb-free-video-game-database-api)  
 #### 5. [REST Modellierung](5.-REST-Modellierung#51-rest-modellierung)  
 5.1 [Rest Spezifikation](5.-REST-Modellierung#51-rest-spezifikation)  
 5.2 [Ressourcen](5.-REST-Modellierung#52-ressourcen)  
@@ -22,9 +22,10 @@
 #### 6. [Anwendungslogik](6.-Anwendungslogik)  
 6.1 [Dienstgeber](6.-Anwendungslogik#61-dienstgeber)  
 6.2 [Dienstnutzer](6.-Anwendungslogik#62-dienstnutzer)  
-#### 9.0 [Projekt Dokumentation](9.0-Projekt-Dokumentation)  
-9.0.1 [Dokumentation](9.0-Projekt-Dokumentation#dokumentation)  
-9.0.2 [Protokolle](9.0-Projekt-Dokumentation#Protokolle)  
+#### 7.0 [Use Cases](7.-Use-Cases)  
+#### 9.0 [Projekt Dokumentation](9.0-Verlauf-der-Projektdokumentation-&-Protokolle)  
+9.0.1 [Dokumentation](9.0-Verlauf-der-Projektdokumentation-&-Protokolle#dokumentation)  
+9.0.2 [Protokolle](9.0-Verlauf-der-Projektdokumentation-&-Protokolle#Protokolle)  
 #### 9.1 [Arbeitsmatrix](9.1-Arbeitsmatrix)
 
 
