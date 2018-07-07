@@ -30,7 +30,6 @@ All API calls take the form `http://api.[placeholder].com/{resource name}`.
 Example URL: `http://api.[placeholder].com/games/123` (this will return the game information about 'World of Warcraft')
 
 #### Return Value
-
 Returns basic game informations about a certain game.
 
 #### Method
@@ -76,6 +75,23 @@ Example URL: `http://api.[placeholder].com/users`
 
 #### Return Value
 Returns **list** containing informations about all users
+
+#### JSON example for users
+```JSON
+{
+	"data": [{
+		"id": 1,
+		"name": "Name1",
+		"nachname": "Nachname1",
+		"username": "username1",
+		"games": [{
+			"name": "Game1",
+			"tags": ["tag1", "tag2"]
+		}]
+	}],
+	"lastUserId": 2
+}
+```
 
 #### Method
 - GET
@@ -172,6 +188,23 @@ Example URL: `http://api.[placeholder].com/events/1`
 #### Return Value
 Returns information about a certain event
 
+#### JSON example for events
+```JSON
+{
+	"data": [{
+		"id": "1",
+		"name": "Event 1",
+                "date": 01.01.2019,
+		"members": ["0"],
+		"maxMember": "1",
+		"game": "Game 1",
+		"requirements": "none",
+		"tags": ["tag1"]
+	}],
+	"lastGroupsID": 2
+}
+```
+
 #### Method
 - GET
 - PUT
@@ -210,6 +243,22 @@ Example URL: `http://api.[placeholder].com/groups`
 
 #### Return Value
 Returns **list** containing information about all groups
+
+#### JSON example for groups
+```JSON
+{
+	"data": [{
+		"id": "1",
+		"name": "Gruppe 1",
+		"members": ["0"],
+		"maxMember": "1",
+		"game": "Game 1",
+		"requirements": "none",
+		"tags": ["tag1"]
+	}],
+	"lastGroupsID": 2
+}
+```
 
 #### Method
 - GET
