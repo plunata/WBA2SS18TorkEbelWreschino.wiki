@@ -13,6 +13,8 @@
 3.1 [REST Spezifikation](3.-REST-Modellierung#31-rest-spezifikation)  
 3.2 [Ressourcen](3.-REST-Modellierung#32-ressourcen)  
 3.3 [RMM und REST-Prinzipien im Bezug auf unseren Web-Service](3.-REST-Modellierung#33-rmm-und-rest-prinzipien-im-bezug-auf-unseren-web-service)  
+Anhang zu 3.1: [HTTP Statuscodes](3.-REST-Modellierung#anhang-zu-31-http-statuscodes)
+
 #### 4 [Topic Modellierung](4.-Topic-Modellierung)  
 #### 5 [Use Cases](5.-Use-Cases)  
 #### 6. [SRP Analyse](6.-SRP-Analyse)  
