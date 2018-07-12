@@ -66,8 +66,10 @@ Quelle: [Link](https://th-koeln.sciebo.de/s/I8Kk1OuCEkzM3Za#pdfviewer)
 - [ ] Dokumentation sollte bearbeitet werden:
    - [ ] Warum Query-/Path-Parameter? - _(Natalie)_
    - [ ] Warum haben wir die Projektidee bearbeitet? - _(Natalie)_
+   - [ ] Fazit & Pitfalls
+   - [ ] Arbeitsmatrix
    - [x] ~~Topic-Modellierung überarbeiten - _(Aaron)_~~
-   - [x] Domänenmodell - Beschreibungen
+   - [x] ~~Domänenmodell - Beschreibungen~~
    - [x] ~~Home (Links) bearbeiten~~
 - [x] ~~Games Resource fixen - _(Aaron)_~~
 - [x] ~~API Dokumentation erstellen - _(Aaron)_~~
