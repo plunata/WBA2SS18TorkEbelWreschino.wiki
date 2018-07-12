@@ -1,7 +1,17 @@
-# Dokumentation
+# Projektablauf und Meilensteine
 
+### 09.04.18 Überlegungen zur Projektidee ✔️
+### 16.04.18 Domänenmodellierung, SRP-Analyse ✔️
+### 23.04.18 Proof of Concept, API-Analyse ✔️
+### 30.04.18 REST-Modellierung (Dienstgeber) ✔️
+### 28.05.18 Topic-Modellierung (Dienstnutzer) ✔️
+### 18.06.18 Anwendungslogik-Beschreibung, Finale Ressourcendefinition, Vorführung des REST-Services ✔️
+### 16.07.18 Erste Abgabe
+### 30.08.18 Zweite Abgabe (Fehlerkorrekturen, Verfeinerungen, optionale Elemente)
 
 &nbsp;
+
+# Dokumentation
 
 ### Projekt Idee
 Geplantes Szenario:<br>
@@ -15,18 +25,6 @@ Das Ürsprüngliche Konzept war noch nicht genau genug auf ein einzelnes Anwendu
 Problemszenario:<br>
 Melanie spielt gerne Videospiele und möchte gerne ihre Mehrspieler-Spiele mit anderen Leuten spielen, hat aber keinen Bekannten im Freundeskreis der ihr Interesse am Gaming teilt. Online Foren sind ihr meist zu langsam und unpraktisch um Mitspieler zu finden. Manchmal ist ihre Zeit knapp und sie möchte ihre Zeit effektiv nutzen und schnell sehen können ob Gruppen nach Mitgliedern suchen oder sie selbst möchte nach Leuten suchen.
 
-
-&nbsp;
-
-### Domain Model
-
-
-&nbsp;
-
-### Dienstgeber
----
----
----
 # Protokolle
 
 
