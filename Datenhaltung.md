@@ -1,0 +1,5 @@
+## JSON statt XML
+Wir haben JSON als Datenformat gewählt, weil es im Gegensatz zu XML-Dokumenten leichtgewichtiger und einfacher zu parsen ist, da JavaScript bereits Methoden dafür zur Verfügung stellt. Außerdem hat es unserer Meinung nach eine simplere, gut lesbare Syntax. Vorteilhaft war auch, dass wir damit bereits Erfahrung hatten.
+
+## Lokale vs. Externe Datenbank
+Da unsere Applikation im Rahmen dieses Projekts nicht besonders komplex ist und wir demnach nicht geplant haben, allzu viele Daten einzuspeisen, haben wir uns aus zeittechnischen Gründen entschieden, eine lokale Datenbank in Form von JSON zu implementieren. Uns ist durchaus bewusst, dass es empfehlenswert ist, bei umfangreichen Projekten mit Datenbanken zu arbeiten. JSON ist zwar schneller als eine externe Datenbank, allerdings nicht so skalierbar und performant.
