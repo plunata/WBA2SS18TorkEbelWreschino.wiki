@@ -28,7 +28,7 @@ Anhang zu 3.1: [HTTP Statuscodes](3.-REST-Modellierung#anhang-zu-31-http-statusc
 9.1 [Dienstgeber](9.-Anwendungslogik#91-dienstgeber)  
 9.2 [Dienstnutzer](9.-Anwendungslogik#92-dienstnutzer)  
 
-#### Anhang 0: [To Do](Anhang-0:-To-Do)
-#### Anhang 1: [Verlauf des Projekts & Protokolle](9.0-Verlauf-der-Projektdokumentation-&-Protokolle)  
-#### Anhang 2: [Arbeitsmatrix](Anhang-2:-Arbeitsmatrix)
-#### Anhang 3: [API Dokumentation](Anhang-3:-API-Dokumentation)
+#### Anhang 0: [To Do](https://github.com/plunata/WBA2SS18TorkEbelWreschino/wiki/Anhang-0:-To-Do)
+#### Anhang 1: [Verlauf des Projekts & Protokolle](https://github.com/plunata/WBA2SS18TorkEbelWreschino/wiki/Anhang-1:-Verlauf-des-Projekts-&-Protokolle)  
+#### Anhang 2: [Arbeitsmatrix](https://github.com/plunata/WBA2SS18TorkEbelWreschino/wiki/Anhang-2:-Arbeitsmatrix)
+#### Anhang 3: [API Dokumentation](https://github.com/plunata/WBA2SS18TorkEbelWreschino/wiki/Anhang-3:-API-Dokumentation)
