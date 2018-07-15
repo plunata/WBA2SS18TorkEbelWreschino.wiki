@@ -20,15 +20,15 @@ Programmierung:
 
 Thema | Aaron Wreschino | Natalie Tork Alinaghipour 
 --- | --- | ---
-**Dienstgeber** | **0** | **0**
-Main Server Script | 0 | 0
-Resources | 0 | 0
-Externe Web API | 0 | 0
-Deployment | 0 | 0
-JSON Database | 0 | 0
-**Dienstnutzer** | **0** | **0**
-Interactive Interface | 0 | 0
-async (faye) | 0 | 0
-Requests | 0 | 0
-Functions(Group search) | 0 | 0
-declaration 'Dienstnutzer' (README.txt) | 0 | 0
+**Dienstgeber** | **35** | **65**
+Main Server Script | 75 | 25
+Resources | 25 | 75
+Externe Web API | 50 | 50
+Deployment | 1 | 99
+JSON Database | 50 | 50
+**Dienstnutzer** | **65** | **35**
+Interactive Interface | 99 | 1
+async (faye) | 75 | 25
+Requests | 50 | 50
+Functions (Group search) | 50 | 50
+declaration 'Dienstnutzer' (README.txt) | 50 | 50
