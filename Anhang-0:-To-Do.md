@@ -73,8 +73,8 @@ Quelle: [Link](https://th-koeln.sciebo.de/s/I8Kk1OuCEkzM3Za#pdfviewer)
    - [x] ~~Home (Links) bearbeiten~~
 - [x] ~~Games Resource fixen - _(Aaron)_~~
 - [x] ~~API Dokumentation erstellen - _(Aaron)_~~
-   - [x] API Dokumentation überarbeiten _(Natalie)_
-       - [x] JSON Struktur hinzufügen
+   - [x] ~~API Dokumentation überarbeiten _(Natalie)_~~
+       - [x] ~~JSON Struktur hinzufügen~~
 - [x] ~~ask if we should change games~~
 
 ### ab dem 9. Juli - abgabe
