@@ -79,17 +79,14 @@ Returns **list** containing informations about all users
 #### JSON example for users
 ```JSON
 {
-	"data": [{
-		"id": 1,
-		"name": "Name1",
-		"nachname": "Nachname1",
-		"username": "username1",
-		"games": [{
-			"name": "Game1",
-			"tags": ["tag1", "tag2"]
-		}]
-	}],
-	"lastUserId": 2
+	"id": 1,
+	"name": "Name1",
+	"nachname": "Nachname1",
+	"username": "username1",
+	"games": [{
+		"name": "Game1",
+		"tags": ["tag1", "tag2"]
+	}]
 }
 ```
 
@@ -191,17 +188,14 @@ Returns information about a certain event
 #### JSON example for events
 ```JSON
 {
-	"data": [{
-		"id": "1",
-		"name": "Event 1",
-                "date": 01.01.2019,
-		"members": ["0"],
-		"maxMember": "1",
-		"game": "Game 1",
-		"requirements": "none",
-		"tags": ["tag1"]
-	}],
-	"lastGroupsID": 2
+	"id": "1",
+	"name": "Event 1",
+        "date": 01.01.2019,
+	"members": ["0"],
+	"maxMember": "1",
+	"game": "Game 1",
+	"requirements": "none",
+	"tags": ["tag1"]
 }
 ```
 
@@ -247,16 +241,13 @@ Returns **list** containing information about all groups
 #### JSON example for groups
 ```JSON
 {
-	"data": [{
-		"id": "1",
-		"name": "Gruppe 1",
-		"members": ["0"],
-		"maxMember": "1",
-		"game": "Game 1",
-		"requirements": "none",
-		"tags": ["tag1"]
-	}],
-	"lastGroupsID": 2
+	"id": "1",
+	"name": "Gruppe 1",
+	"members": ["0"],
+	"maxMember": "1",
+	"game": "Game 1",
+	"requirements": "none",
+	"tags": ["tag1"]
 }
 ```
 
