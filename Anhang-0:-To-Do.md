@@ -11,7 +11,7 @@
 - [x] Es ist erstrebenswert, dass auch die **Hypermedia Konzepte** zum Einsatz kommen (Richardson Level 3).  
 - [x] Durch das Problemszenario begründet wird eine **Publish/Subscribe** Kommunikation realisiert und es gibt eine **Topic Modellierung** dafür.  
 - [x] Dienstnutzer und Dienstanbieter werden auf einem **verteilten Hardwaresystem** vorgeführt: d.h., dass entweder der Dienstanbieter über einen entsprechenden Dienst im Web „deployed“ wird, oder zwei Computer lokal über ein adhoc Netzwerk verbunden werden.  
-- [ ] Die Anteile der einzelnen Teammitglieder an dem Ergebnis sind in einer **Arbeitsmatrix** dokumentiert und sind im Einklang mit dem Github Commit Protokoll.  
+- [x] Die Anteile der einzelnen Teammitglieder an dem Ergebnis sind in einer **Arbeitsmatrix** dokumentiert und sind im Einklang mit dem Github Commit Protokoll.  
   
 Quelle: [Link](https://th-koeln.sciebo.de/s/I8Kk1OuCEkzM3Za#pdfviewer)  
 
@@ -50,8 +50,8 @@ Quelle: [Link](https://th-koeln.sciebo.de/s/I8Kk1OuCEkzM3Za#pdfviewer)
 - [x] ~~Resourcendefintion REST fertig - _(Natalie und Aaron)_~~
 - [x] ~~3 Use-Cases geschrieben - _(Natalie)_~~
 - [x] ~~Programmcode dokumentieren - _(Aaron)_~~
-- [ ] Programmcode dokumentieren - _(Natalie)_
-- [ ] Dokumentation schreiben - _(Natalie)_
+- [x] ~~Programmcode dokumentieren - _(Natalie)_~~
+- [x] ~~Dokumentation schreiben - _(Natalie)_~~
 
 ### ab dem 25. Juni - 2. Juli
 - [x] ~~Deployment, Heroku - _(Natalie)_~~
@@ -63,11 +63,11 @@ Quelle: [Link](https://th-koeln.sciebo.de/s/I8Kk1OuCEkzM3Za#pdfviewer)
    - [x] präziser formulieren (Kapitel Hypermedia, Validierung und Vorschläge überarbeiten, da nicht genau genug)
         - Notiz zu Hypermedia: Repräsentation der Ressource wird geändert, nicht die Ressource selbst
 - [x] ~~Hinzufügen von Hypermedia - _(Aaron)_~~
-- [ ] Dokumentation sollte bearbeitet werden:
+- [x] ~~Dokumentation sollte bearbeitet werden:~~
    - [ ] Warum Query-/Path-Parameter? - _(Natalie)_
    - [ ] Warum haben wir die Projektidee bearbeitet? - _(Natalie)_
    - [ ] Fazit & Pitfalls
-   - [ ] Arbeitsmatrix
+   - [x] ~~Arbeitsmatrix~~
    - [x] ~~Topic-Modellierung überarbeiten - _(Aaron)_~~
    - [x] ~~Domänenmodell - Beschreibungen~~
    - [x] ~~Home (Links) bearbeiten~~
