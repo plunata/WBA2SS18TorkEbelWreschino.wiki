@@ -3,18 +3,18 @@ Dokumentation:
 
 Thema | Aaron Wreschino | Natalie Tork Alinaghipour 
 --- | --- | ---
-Exposé | 0 | 0
-Modelle | 0 | 0
-SRP Analyse | 0 | 0
-Analysen Web APIs | 0 | 0
-REST Modellierung | 0 | 0
-Topic | 0 | 0
-Anwendungslogik | 0 | 0
-Use Cases | 0 | 0
-Protokolle | 0 | 0
-Verlauf der Projektdokumentation | 0 | 0
-API Dokumentation | 0 | 0
-Wiki Pflege | 0 | 0
+Exposé | 50 | 50
+Modelle | 50 | 50
+SRP Analyse | 50 | 50
+Analysen Web APIs | 50 | 50
+REST Modellierung | 50 | 50
+Topic | 50 | 50
+Anwendungslogik | 50 | 50
+Use Cases | 25 | 75
+Protokolle | 75 | 25
+Beschreibung des Projektablaufs | 50 | 50
+API Dokumentation | 50 | 50
+Wiki Pflege | 50 | 50
 
 Programmierung:  
 
