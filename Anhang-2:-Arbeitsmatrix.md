@@ -1,5 +1,5 @@
 Anteile In Prozent:  
-Dokumentation:  
+#### Dokumentation:  
 
 Thema | Aaron Wreschino | Natalie Tork Alinaghipour 
 --- | --- | ---
@@ -16,7 +16,7 @@ Beschreibung des Projektablaufs | 50 | 50
 API Dokumentation | 50 | 50
 Wiki Pflege | 50 | 50
 
-Programmierung:  
+#### Programmierung:  
 
 Thema | Aaron Wreschino | Natalie Tork Alinaghipour 
 --- | --- | ---
