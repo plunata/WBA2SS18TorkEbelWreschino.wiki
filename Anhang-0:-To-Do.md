@@ -65,7 +65,7 @@ Quelle: [Link](https://th-koeln.sciebo.de/s/I8Kk1OuCEkzM3Za#pdfviewer)
 - [x] ~~Hinzufügen von Hypermedia - _(Aaron)_~~
 - [x] ~~Dokumentation sollte bearbeitet werden:~~
    - [ ] Warum Query-/Path-Parameter? - _(Natalie)_
-   - [ ] Warum haben wir die Projektidee bearbeitet? - _(Natalie)_
+   - [x] ~~Warum haben wir die Projektidee bearbeitet? - _(Natalie)_~~
    - [ ] Fazit & Pitfalls
    - [x] ~~Arbeitsmatrix~~
    - [x] ~~Topic-Modellierung überarbeiten - _(Aaron)_~~
@@ -78,4 +78,4 @@ Quelle: [Link](https://th-koeln.sciebo.de/s/I8Kk1OuCEkzM3Za#pdfviewer)
 - [x] ~~ask if we should change games~~
 
 ### ab dem 9. Juli - abgabe
-- [ ] doku komplett durchgehen und fehler beheben
+- [x] ~~doku komplett durchgehen und fehler beheben~~
