@@ -12,6 +12,7 @@
 #### 3.0 [REST Modellierung](03.-REST-Modellierung)  
 3.1 [REST Spezifikation](03.-REST-Modellierung#31-rest-spezifikation)  
 3.2 [Ressourcen](03.-REST-Modellierung#32-ressourcen)  
+3.2.2 [Erläuterungen zu Path-/Query-Parameter und Primär-/Subressourcen](03.-REST-Modellierung#322-erl%C3%A4uterungen-zu-path-query-parameter-und-prim%C3%A4r-subressourcen) <br>
 3.3 [RMM und REST-Prinzipien im Bezug auf unseren Web-Service](03.-REST-Modellierung#33-rmm-und-rest-prinzipien-im-bezug-auf-unseren-web-service)  
 Anhang zu 3.1: [HTTP Statuscodes](03.-REST-Modellierung#anhang-zu-31-http-statuscodes)
 
